@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Название *" android:textSize="14sp" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etLiftName" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text" android:padding="12dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Грузоподъемность (т) *" android:textSize="14sp"
+            android:layout_marginTop="12dp" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etLiftCapacity" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="numberDecimal"
+            android:padding="12dp" android:background="@android:drawable/edit_text"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Описание" android:textSize="14sp"
+            android:layout_marginTop="12dp" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etLiftDescription" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="textMultiLine"
+            android:padding="12dp" android:background="@android:drawable/edit_text"/>
+
+        <CheckBox android:id="@+id/cbLiftActive" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Активен"
+            android:layout_marginTop="12dp" android:checked="true"/>
+    </LinearLayout>
+</ScrollView>
